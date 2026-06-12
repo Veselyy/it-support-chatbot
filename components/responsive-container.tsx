@@ -17,13 +17,13 @@ export function ResponsiveContainer({ children, ...props }: ContainerProps) {
   if (!isReady) {
     return (
       <Center h={props.h ?? "100dvh"}>
-        <Loader color="teal" />
+        <Loader color="indigo" />
       </Center>
     );
   }
 
   return (
-    <Container size={isDesktop ? "lg" : "xs"} {...props}>
+    <Container size={isDesktop ? "lg" : "xs"} p="xs" h="100dvh" w="100%" {...props}>
       {children}
     </Container>
   );

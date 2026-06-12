@@ -9,7 +9,6 @@ import { ResponsiveContainer } from "@/components/responsive-container";
 export default function Home() {
   return (
     <ResponsiveContainer
-      h="100dvh"
       style={{
         display: "flex",
         alignItems: "center",
@@ -21,7 +20,7 @@ export default function Home() {
           <Text
             size="sm"
             fw={600}
-            c="teal"
+            c="indigo"
             tt="uppercase"
             style={{ letterSpacing: "0.1em" }}
           >
@@ -32,7 +31,8 @@ export default function Home() {
         </Stack>
 
         <Text c="dimmed" size="lg">
-          Popište problém chatbotu. Pokud to nepůjde vyřešit online, technik dostane
+          Popište problém chatbotu.<br />
+          Pokud to nepůjde vyřešit online, technik dostane
           shrnutí a připraví se na váš hovor.
         </Text>
 
@@ -42,7 +42,7 @@ export default function Home() {
           size="lg"
           radius="md"
           fullWidth
-          color="teal"
+          color="indigo"
         >
           Spustit chat
         </Button>
